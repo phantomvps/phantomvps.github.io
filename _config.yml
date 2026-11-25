@@ -1,0 +1,26 @@
+# PhantomVPS Blog - GitHub Pages (built by GitHub's own Jekyll; every plugin below is on the Pages allow-list)
+title: PhantomVPS Blog
+description: Practical Linux, self-hosting and crypto-payment guides from PhantomVPS.
+url: https://phantomvps.github.io
+baseurl: ""
+lang: en
+theme: minima
+plugins:
+  - jekyll-seo-tag      # <link rel="canonical"> from each post's canonical_url front matter
+  - jekyll-sitemap
+  - jekyll-feed
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+permalink: /:title/      # the syndicator records https://phantomvps.github.io/<slug>/
+show_excerpts: true
+header_pages:
+  - about.md
+author: PhantomVPS
+social:
+  name: PhantomVPS
+  links:
+    - https://phantomvps.com
+exclude:
+  - README.md
